@@ -1,0 +1,54 @@
+{
+ "quickFilters": [
+  {
+   "name": "⚡ Cached",
+   "query": "/^(?!.*\\u2062)/",
+   "fields": [
+    "name"
+   ]
+  },
+  {
+   "name": "🌈 DV",
+   "query": "dv",
+   "fields": [
+    "visualTags"
+   ]
+  },
+  {
+   "name": "🔥 4K",
+   "query": "2160p",
+   "fields": [
+    "resolution"
+   ]
+  },
+  {
+   "name": "💎 Remux",
+   "query": "remux",
+   "fields": [
+    "quality"
+   ]
+  },
+  {
+   "name": "🏷️ Top",
+   "query": "/ t1$|^seadex best$/",
+   "fields": [
+    "rseMatched",
+    "seadex"
+   ]
+  },
+  {
+   "name": "🚀 FHD",
+   "query": "1080p",
+   "fields": [
+    "resolution"
+   ]
+  },
+  {
+   "name": "🎧 Atmos",
+   "query": "/⁘snd:[^⁘]*atmos/",
+   "fields": [
+    "description"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,4215 @@
+{
+ "badges": [
+  {
+   "label": "Title · 4K",
+   "match": "^2160p$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/title-4k-q1.svg",
+   "border": "#b8955a",
+   "group": "resolution",
+   "fields": [
+    "resolution"
+   ]
+  },
+  {
+   "label": "Title · 1440",
+   "match": "^1440p$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/title-1440-q2.svg",
+   "border": "#ece2cc80",
+   "group": "resolution",
+   "fields": [
+    "resolution"
+   ]
+  },
+  {
+   "label": "Title · 1080",
+   "match": "^1080p$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/title-1080-q2.svg",
+   "border": "#ece2cc80",
+   "group": "resolution",
+   "fields": [
+    "resolution"
+   ]
+  },
+  {
+   "label": "Title · 720",
+   "match": "^720p$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/title-720-q4.svg",
+   "border": "#966edc8c",
+   "group": "resolution",
+   "fields": [
+    "resolution"
+   ]
+  },
+  {
+   "label": "Title · SD",
+   "match": "^(576p|480p|360p|240p|144p)$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/title-sd-q5.svg",
+   "border": "#c0283f",
+   "group": "resolution",
+   "fields": [
+    "resolution"
+   ]
+  },
+  {
+   "label": "Title · ?",
+   "match": "(?=[\\s\\S]*⁘nores\\b)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/title-unknown-res.svg",
+   "border": "#c0283f",
+   "group": "resolution",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Title · REMUX",
+   "match": "^bluray remux$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/title-remux-q1.svg",
+   "border": "#b8955a",
+   "group": "source",
+   "fields": [
+    "quality"
+   ]
+  },
+  {
+   "label": "Title · BLURAY",
+   "match": "^bluray$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/title-bluray-q2.svg",
+   "border": "#ece2cc80",
+   "group": "source",
+   "fields": [
+    "quality"
+   ]
+  },
+  {
+   "label": "Title · WEB-DL",
+   "match": "^web-dl$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/title-web-dl-q3.svg",
+   "border": "#5fd3b88c",
+   "group": "source",
+   "fields": [
+    "quality"
+   ]
+  },
+  {
+   "label": "Title · WEBRIP",
+   "match": "^webrip$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/title-webrip-q4.svg",
+   "border": "#966edc8c",
+   "group": "source",
+   "fields": [
+    "quality"
+   ]
+  },
+  {
+   "label": "Title · HDTV",
+   "match": "^hdtv$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/title-hdtv-q5.svg",
+   "border": "#c0283f",
+   "group": "source",
+   "fields": [
+    "quality"
+   ]
+  },
+  {
+   "label": "Title · HDRIP",
+   "match": "^(hdrip|hc hd-rip)$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/title-hdrip-q5.svg",
+   "border": "#c0283f",
+   "group": "source",
+   "fields": [
+    "quality"
+   ]
+  },
+  {
+   "label": "Title · DVD REMUX",
+   "match": "^dvd remux$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/title-dvd-remux-q5.svg",
+   "border": "#c0283f",
+   "group": "source",
+   "fields": [
+    "quality"
+   ]
+  },
+  {
+   "label": "Title · DVDRIP",
+   "match": "^dvdrip$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/title-dvdrip-q5.svg",
+   "border": "#c0283f",
+   "group": "source",
+   "fields": [
+    "quality"
+   ]
+  },
+  {
+   "label": "Title · CAM",
+   "match": "^(cam|ts|tc|scr)$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/title-cam-q5.svg",
+   "border": "#c0283f",
+   "group": "source",
+   "fields": [
+    "quality"
+   ]
+  },
+  {
+   "label": "Title · RATING 5",
+   "match": "\\u2064\\u2063{5}\\u2064",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/title-rating-5.svg",
+   "border": "transparent",
+   "group": "rating",
+   "fields": [
+    "name"
+   ]
+  },
+  {
+   "label": "Title · RATING 4.5",
+   "match": "\\u2064\\u2063{4}\\u2061\\u2064",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/title-rating-4-5.svg",
+   "border": "transparent",
+   "group": "rating",
+   "fields": [
+    "name"
+   ]
+  },
+  {
+   "label": "Title · RATING 4",
+   "match": "\\u2064\\u2063{4}\\u2064",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/title-rating-4.svg",
+   "border": "transparent",
+   "group": "rating",
+   "fields": [
+    "name"
+   ]
+  },
+  {
+   "label": "Title · RATING 3.5",
+   "match": "\\u2064\\u2063{3}\\u2061\\u2064",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/title-rating-3-5.svg",
+   "border": "transparent",
+   "group": "rating",
+   "fields": [
+    "name"
+   ]
+  },
+  {
+   "label": "Title · RATING 3",
+   "match": "\\u2064\\u2063{3}\\u2064",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/title-rating-3.svg",
+   "border": "transparent",
+   "group": "rating",
+   "fields": [
+    "name"
+   ]
+  },
+  {
+   "label": "Title · RATING 2.5",
+   "match": "\\u2064\\u2063{2}\\u2061\\u2064",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/title-rating-2-5.svg",
+   "border": "transparent",
+   "group": "rating",
+   "fields": [
+    "name"
+   ]
+  },
+  {
+   "label": "Title · RATING 2",
+   "match": "\\u2064\\u2063{2}\\u2064",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/title-rating-2.svg",
+   "border": "transparent",
+   "group": "rating",
+   "fields": [
+    "name"
+   ]
+  },
+  {
+   "label": "Title · RATING 1.5",
+   "match": "\\u2064\\u2063{1}\\u2061\\u2064",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/title-rating-1-5.svg",
+   "border": "transparent",
+   "group": "rating",
+   "fields": [
+    "name"
+   ]
+  },
+  {
+   "label": "Title · RATING 1",
+   "match": "\\u2064\\u2063{1}\\u2064",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/title-rating-1.svg",
+   "border": "transparent",
+   "group": "rating",
+   "fields": [
+    "name"
+   ]
+  },
+  {
+   "label": "Title · RATING 0.5",
+   "match": "\\u2064\\u2061\\u2064",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/title-rating-0-5.svg",
+   "border": "transparent",
+   "group": "rating",
+   "fields": [
+    "name"
+   ]
+  },
+  {
+   "label": "Title · SEADEX BEST",
+   "match": "^seadex best$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/title-seadex-best-q1.svg",
+   "border": "#b8955a",
+   "group": "seadex",
+   "fields": [
+    "seadex"
+   ]
+  },
+  {
+   "label": "Title · SEADEX ALT",
+   "match": "^seadex$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/title-seadex-alt-q2.svg",
+   "border": "#ece2cc80",
+   "group": "seadex",
+   "fields": [
+    "seadex"
+   ]
+  },
+  {
+   "label": "Title · UPSCALED",
+   "match": "(?=[\\s\\S]*⁘upscaled\\b)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/title-upscaled-warn.svg",
+   "border": "#c0283f",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Title · DISC",
+   "match": "(?=[\\s\\S]*⁘disc\\b)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/title-disc-q5.svg",
+   "border": "#c0283f",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Title · NO EN/EL",
+   "match": "(?=[\\s\\S]*⁘noenel\\b)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/title-no-en-el-q5.svg",
+   "border": "#c0283f",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Title · DUB ONLY",
+   "match": "(?=[\\s\\S]*⁘dubonly\\b)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/title-dub-only-q5.svg",
+   "border": "#c0283f",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Title · NO SUBS",
+   "match": "(?=[\\s\\S]*⁘nosubs\\b)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/title-no-subs-q5.svg",
+   "border": "#c0283f",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Title · LIBRARY",
+   "match": "(?=[\\s\\S]*⁘lib\\b)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/title-library.svg",
+   "border": "#10685a",
+   "background": "#0c554973",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Title · TORRENT · FEW SEEDS",
+   "match": "(?=[\\s\\S]*⁘torrent\\b)(?=[\\s\\S]*⁘seeds-few)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/title-torrent-few-seeds-tor3.svg",
+   "border": "#966edc66",
+   "group": "readiness",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Title · TORRENT · SEEDS ?",
+   "match": "(?=[\\s\\S]*⁘torrent\\b)(?=[\\s\\S]*⁘seeds-unk)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/title-torrent-seeds-tor2.svg",
+   "border": "#966edc8c",
+   "group": "readiness",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Title · TORRENT · SEEDS OK",
+   "match": "(?=[\\s\\S]*⁘torrent\\b)(?=[\\s\\S]*⁘seeds(?!-))",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/title-torrent-seeds-ok-tor1.svg",
+   "border": "#966edc",
+   "background": "#966edc33",
+   "group": "readiness",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Title · USENET · NZB BAD",
+   "match": "(?=[\\s\\S]*⁘usenet\\b)(?=[\\s\\S]*⁘notready\\b)(?=[\\s\\S]*⁘nzb-bad)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/title-usenet-nzb-bad-net3.svg",
+   "border": "#6ea0e666",
+   "group": "readiness",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Title · USENET · NZB OK",
+   "match": "(?=[\\s\\S]*⁘usenet\\b)(?=[\\s\\S]*⁘notready\\b)(?=[\\s\\S]*⁘nzb-ok)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/title-usenet-nzb-ok-net1.svg",
+   "border": "#6ea0e6",
+   "background": "#6ea0e62e",
+   "group": "readiness",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Title · USENET · NZB ?",
+   "match": "(?=[\\s\\S]*⁘usenet\\b)(?=[\\s\\S]*⁘notready\\b)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/title-usenet-nzb-net2.svg",
+   "border": "#6ea0e68c",
+   "group": "readiness",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Title · USENET",
+   "match": "(?=[\\s\\S]*⁘usenet\\b)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/title-usenet-net1.svg",
+   "border": "#6ea0e6",
+   "background": "#6ea0e62e",
+   "group": "readiness",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Title · FEW SEEDS",
+   "match": "(?=[\\s\\S]*⁘notready\\b)(?=[\\s\\S]*⁘seeds-few)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/title-few-seeds-q5.svg",
+   "border": "#c0283f",
+   "group": "readiness",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Title · SEEDS ?",
+   "match": "(?=[\\s\\S]*⁘notready\\b)(?=[\\s\\S]*⁘seeds-unk)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/title-seeds-q4.svg",
+   "border": "#966edc8c",
+   "group": "readiness",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Title · SEEDS OK",
+   "match": "(?=[\\s\\S]*⁘notready\\b)(?=[\\s\\S]*⁘seeds(?!-))",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/title-seeds-ok-q3.svg",
+   "border": "#5fd3b88c",
+   "group": "readiness",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "break · HDR",
+   "match": "[\\s\\S]",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/break-hdr.svg",
+   "border": "transparent"
+  },
+  {
+   "label": "HDR · DOLBY VISION · HDR10+",
+   "match": "(?=[\\s\\S]*\\bdv\\b)(?=[\\s\\S]*hdr10\\+)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/hdr-dolby-vision-hdr10-q1.svg",
+   "border": "#b8955a",
+   "group": "hdr",
+   "fields": [
+    "visualTags"
+   ]
+  },
+  {
+   "label": "HDR · DOLBY VISION · HDR10",
+   "match": "(?=[\\s\\S]*\\bdv\\b)(?=[\\s\\S]*\\bhdr10(?![+\\w]))",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/hdr-dolby-vision-hdr10-q1.svg",
+   "border": "#b8955a",
+   "group": "hdr",
+   "fields": [
+    "visualTags"
+   ]
+  },
+  {
+   "label": "HDR · DOLBY VISION · HDR",
+   "match": "(?=[\\s\\S]*\\bdv\\b)(?=[\\s\\S]*\\bhdr(?![+\\w]))",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/hdr-dolby-vision-hdr-q1.svg",
+   "border": "#b8955a",
+   "group": "hdr",
+   "fields": [
+    "visualTags"
+   ]
+  },
+  {
+   "label": "HDR · DOLBY VISION",
+   "match": "\\bdv\\b",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/hdr-dolby-vision-q2.svg",
+   "border": "#ece2cc80",
+   "group": "hdr",
+   "fields": [
+    "visualTags"
+   ]
+  },
+  {
+   "label": "HDR · HDR10+",
+   "match": "hdr10\\+",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/hdr-hdr10-q2.svg",
+   "border": "#ece2cc80",
+   "group": "hdr",
+   "fields": [
+    "visualTags"
+   ]
+  },
+  {
+   "label": "HDR · HDR10",
+   "match": "\\bhdr10(?![+\\w])",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/hdr-hdr10-q3.svg",
+   "border": "#5fd3b88c",
+   "group": "hdr",
+   "fields": [
+    "visualTags"
+   ]
+  },
+  {
+   "label": "HDR · HDR",
+   "match": "\\bhdr(?![+\\w])",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/hdr-hdr-q3.svg",
+   "border": "#5fd3b88c",
+   "group": "hdr",
+   "fields": [
+    "visualTags"
+   ]
+  },
+  {
+   "label": "HDR · HLG",
+   "match": "\\bhlg\\b",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/hdr-hlg-q4.svg",
+   "border": "#966edc8c",
+   "group": "hdr",
+   "fields": [
+    "visualTags"
+   ]
+  },
+  {
+   "label": "HDR · SDR",
+   "match": "\\bsdr\\b",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/hdr-sdr-grey.svg",
+   "border": "#a49db473",
+   "group": "hdr",
+   "fields": [
+    "visualTags"
+   ]
+  },
+  {
+   "label": "break · Sound",
+   "match": "[\\s\\S]",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/break-sound.svg",
+   "border": "transparent"
+  },
+  {
+   "label": "Sound · TRUEHD ATMOS",
+   "match": "⁘snd:(?=[^⁘]*truehd)(?=[^⁘]*atmos)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/sound-truehd-atmos-q1.svg",
+   "border": "#b8955a",
+   "group": "sound",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Sound · DTS:X",
+   "match": "⁘snd:[^⁘]*dts:x",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/sound-dts-x-q1.svg",
+   "border": "#b8955a",
+   "group": "sound",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Sound · DD+ ATMOS",
+   "match": "⁘snd:(?=[^⁘]*dd\\+)(?=[^⁘]*atmos)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/sound-dd-atmos-q2.svg",
+   "border": "#ece2cc80",
+   "group": "sound",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Sound · DTS-HD MA",
+   "match": "⁘snd:[^⁘]*dts-hd ma",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/sound-dts-hd-ma-q2.svg",
+   "border": "#ece2cc80",
+   "group": "sound",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Sound · TRUEHD",
+   "match": "⁘snd:[^⁘]*truehd",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/sound-truehd-q2.svg",
+   "border": "#ece2cc80",
+   "group": "sound",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Sound · FLAC",
+   "match": "⁘snd:[^⁘]*flac",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/sound-flac-q2.svg",
+   "border": "#ece2cc80",
+   "group": "sound",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Sound · PCM",
+   "match": "⁘snd:[^⁘]*pcm",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/sound-pcm-q2.svg",
+   "border": "#ece2cc80",
+   "group": "sound",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Sound · ATMOS",
+   "match": "⁘snd:[^⁘]*atmos",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/sound-atmos-q2.svg",
+   "border": "#ece2cc80",
+   "group": "sound",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Sound · DTS-HD",
+   "match": "⁘snd:[^⁘]*dts-hd",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/sound-dts-hd-q2.svg",
+   "border": "#ece2cc80",
+   "group": "sound",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Sound · DD+",
+   "match": "⁘snd:[^⁘]*dd\\+",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/sound-dd-q3.svg",
+   "border": "#5fd3b88c",
+   "group": "sound",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Sound · DTS",
+   "match": "⁘snd:[^⁘]*dts",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/sound-dts-q3.svg",
+   "border": "#5fd3b88c",
+   "group": "sound",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Sound · DD",
+   "match": "⁘snd:[^⁘]*\\bdd\\b",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/sound-dd-q4.svg",
+   "border": "#966edc8c",
+   "group": "sound",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Sound · AAC",
+   "match": "⁘snd:[^⁘]*aac",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/sound-aac-q4.svg",
+   "border": "#966edc8c",
+   "group": "sound",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Sound · OPUS",
+   "match": "⁘snd:[^⁘]*opus",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/sound-opus-q4.svg",
+   "border": "#966edc8c",
+   "group": "sound",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Sound · 7.1",
+   "match": "⁘ch:(7\\.1|8)\\b",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/sound-7-1-q1.svg",
+   "border": "#b8955a",
+   "group": "channels",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Sound · 5.1",
+   "match": "⁘ch:(5\\.1|6)\\b",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/sound-5-1-q3.svg",
+   "border": "#5fd3b88c",
+   "group": "channels",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Sound · 2.0",
+   "match": "⁘ch:(2\\.0|2)\\b",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/sound-2-0-q4.svg",
+   "border": "#966edc8c",
+   "group": "channels",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "break · Reliability",
+   "match": "[\\s\\S]",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/break-reliability.svg",
+   "border": "transparent"
+  },
+  {
+   "label": "Reliability · T1",
+   "match": "^(radarr |sonarr )?remux t1$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/reliability-remux-t1.svg",
+   "border": "#b8955a",
+   "group": "tier",
+   "fields": [
+    "rankedRegexMatched",
+    "rseMatched"
+   ]
+  },
+  {
+   "label": "Reliability · T2",
+   "match": "^(radarr |sonarr )?remux t2$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/reliability-remux-t2.svg",
+   "border": "#ece2cc80",
+   "group": "tier",
+   "fields": [
+    "rankedRegexMatched",
+    "rseMatched"
+   ]
+  },
+  {
+   "label": "Reliability · T3",
+   "match": "^(radarr |sonarr )?remux t3$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/reliability-remux-t3.svg",
+   "border": "#5fd3b88c",
+   "group": "tier",
+   "fields": [
+    "rankedRegexMatched",
+    "rseMatched"
+   ]
+  },
+  {
+   "label": "Reliability · T1",
+   "match": "^(radarr |sonarr )?uhd bluray t1$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/reliability-uhd-bluray-t1.svg",
+   "border": "#b8955a",
+   "group": "tier",
+   "fields": [
+    "rankedRegexMatched",
+    "rseMatched"
+   ]
+  },
+  {
+   "label": "Reliability · T2",
+   "match": "^(radarr |sonarr )?uhd bluray t2$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/reliability-uhd-bluray-t2.svg",
+   "border": "#ece2cc80",
+   "group": "tier",
+   "fields": [
+    "rankedRegexMatched",
+    "rseMatched"
+   ]
+  },
+  {
+   "label": "Reliability · T3",
+   "match": "^(radarr |sonarr )?uhd bluray t3$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/reliability-uhd-bluray-t3.svg",
+   "border": "#5fd3b88c",
+   "group": "tier",
+   "fields": [
+    "rankedRegexMatched",
+    "rseMatched"
+   ]
+  },
+  {
+   "label": "Reliability · T1",
+   "match": "^(radarr |sonarr )?hd bluray t1$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/reliability-hd-bluray-t1.svg",
+   "border": "#b8955a",
+   "group": "tier",
+   "fields": [
+    "rankedRegexMatched",
+    "rseMatched"
+   ]
+  },
+  {
+   "label": "Reliability · T2",
+   "match": "^(radarr |sonarr )?hd bluray t2$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/reliability-hd-bluray-t2.svg",
+   "border": "#ece2cc80",
+   "group": "tier",
+   "fields": [
+    "rankedRegexMatched",
+    "rseMatched"
+   ]
+  },
+  {
+   "label": "Reliability · T3",
+   "match": "^(radarr |sonarr )?hd bluray t3$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/reliability-hd-bluray-t3.svg",
+   "border": "#5fd3b88c",
+   "group": "tier",
+   "fields": [
+    "rankedRegexMatched",
+    "rseMatched"
+   ]
+  },
+  {
+   "label": "Reliability · T1",
+   "match": "^(radarr |sonarr )?web t1$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/reliability-web-t1.svg",
+   "border": "#b8955a",
+   "group": "tier",
+   "fields": [
+    "rankedRegexMatched",
+    "rseMatched"
+   ]
+  },
+  {
+   "label": "Reliability · T2",
+   "match": "^(radarr |sonarr )?web t2$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/reliability-web-t2.svg",
+   "border": "#ece2cc80",
+   "group": "tier",
+   "fields": [
+    "rankedRegexMatched",
+    "rseMatched"
+   ]
+  },
+  {
+   "label": "Reliability · T3",
+   "match": "^(radarr |sonarr )?web t3$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/reliability-web-t3.svg",
+   "border": "#5fd3b88c",
+   "group": "tier",
+   "fields": [
+    "rankedRegexMatched",
+    "rseMatched"
+   ]
+  },
+  {
+   "label": "Reliability · T4",
+   "match": "^(radarr |sonarr )?web t4$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/reliability-web-t4.svg",
+   "border": "#5fd3b88c",
+   "group": "tier",
+   "fields": [
+    "rankedRegexMatched",
+    "rseMatched"
+   ]
+  },
+  {
+   "label": "Reliability · T5",
+   "match": "^(radarr |sonarr )?web t5$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/reliability-web-t5.svg",
+   "border": "#966edc8c",
+   "group": "tier",
+   "fields": [
+    "rankedRegexMatched",
+    "rseMatched"
+   ]
+  },
+  {
+   "label": "Reliability · T6",
+   "match": "^(radarr |sonarr )?web t6$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/reliability-web-t6.svg",
+   "border": "#e88a9c99",
+   "group": "tier",
+   "fields": [
+    "rankedRegexMatched",
+    "rseMatched"
+   ]
+  },
+  {
+   "label": "Reliability · T1",
+   "match": "^asian tier 01$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/reliability-asian-t1.svg",
+   "border": "#b8955a",
+   "group": "tier",
+   "fields": [
+    "rankedRegexMatched",
+    "rseMatched"
+   ]
+  },
+  {
+   "label": "Reliability · T2",
+   "match": "^asian tier 02$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/reliability-asian-t2.svg",
+   "border": "#ece2cc80",
+   "group": "tier",
+   "fields": [
+    "rankedRegexMatched",
+    "rseMatched"
+   ]
+  },
+  {
+   "label": "Reliability · T3",
+   "match": "^asian tier 03$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/reliability-asian-t3.svg",
+   "border": "#5fd3b88c",
+   "group": "tier",
+   "fields": [
+    "rankedRegexMatched",
+    "rseMatched"
+   ]
+  },
+  {
+   "label": "Reliability · T1",
+   "match": "^anime bd t1$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/reliability-anime-bd-t1.svg",
+   "border": "#b8955a",
+   "group": "tier",
+   "fields": [
+    "rankedRegexMatched",
+    "rseMatched"
+   ]
+  },
+  {
+   "label": "Reliability · T2",
+   "match": "^anime bd t2$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/reliability-anime-bd-t2.svg",
+   "border": "#ece2cc80",
+   "group": "tier",
+   "fields": [
+    "rankedRegexMatched",
+    "rseMatched"
+   ]
+  },
+  {
+   "label": "Reliability · T3",
+   "match": "^anime bd t3$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/reliability-anime-bd-t3.svg",
+   "border": "#ece2cc80",
+   "group": "tier",
+   "fields": [
+    "rankedRegexMatched",
+    "rseMatched"
+   ]
+  },
+  {
+   "label": "Reliability · T4",
+   "match": "^anime bd t4$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/reliability-anime-bd-t4.svg",
+   "border": "#5fd3b88c",
+   "group": "tier",
+   "fields": [
+    "rankedRegexMatched",
+    "rseMatched"
+   ]
+  },
+  {
+   "label": "Reliability · T5",
+   "match": "^anime bd t5$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/reliability-anime-bd-t5.svg",
+   "border": "#5fd3b88c",
+   "group": "tier",
+   "fields": [
+    "rankedRegexMatched",
+    "rseMatched"
+   ]
+  },
+  {
+   "label": "Reliability · T6",
+   "match": "^anime bd t6$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/reliability-anime-bd-t6.svg",
+   "border": "#966edc8c",
+   "group": "tier",
+   "fields": [
+    "rankedRegexMatched",
+    "rseMatched"
+   ]
+  },
+  {
+   "label": "Reliability · T7",
+   "match": "^anime bd t7$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/reliability-anime-bd-t7.svg",
+   "border": "#966edc8c",
+   "group": "tier",
+   "fields": [
+    "rankedRegexMatched",
+    "rseMatched"
+   ]
+  },
+  {
+   "label": "Reliability · T8",
+   "match": "^anime bd t8$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/reliability-anime-bd-t8.svg",
+   "border": "#e88a9c99",
+   "group": "tier",
+   "fields": [
+    "rankedRegexMatched",
+    "rseMatched"
+   ]
+  },
+  {
+   "label": "Reliability · T1",
+   "match": "^anime web t1$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/reliability-anime-web-t1.svg",
+   "border": "#b8955a",
+   "group": "tier",
+   "fields": [
+    "rankedRegexMatched",
+    "rseMatched"
+   ]
+  },
+  {
+   "label": "Reliability · T2",
+   "match": "^anime web t2$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/reliability-anime-web-t2.svg",
+   "border": "#ece2cc80",
+   "group": "tier",
+   "fields": [
+    "rankedRegexMatched",
+    "rseMatched"
+   ]
+  },
+  {
+   "label": "Reliability · T3",
+   "match": "^anime web t3$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/reliability-anime-web-t3.svg",
+   "border": "#5fd3b88c",
+   "group": "tier",
+   "fields": [
+    "rankedRegexMatched",
+    "rseMatched"
+   ]
+  },
+  {
+   "label": "Reliability · T4",
+   "match": "^anime web t4$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/reliability-anime-web-t4.svg",
+   "border": "#5fd3b88c",
+   "group": "tier",
+   "fields": [
+    "rankedRegexMatched",
+    "rseMatched"
+   ]
+  },
+  {
+   "label": "Reliability · T5",
+   "match": "^anime web t5$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/reliability-anime-web-t5.svg",
+   "border": "#966edc8c",
+   "group": "tier",
+   "fields": [
+    "rankedRegexMatched",
+    "rseMatched"
+   ]
+  },
+  {
+   "label": "Reliability · T6",
+   "match": "^anime web t6$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/reliability-anime-web-t6.svg",
+   "border": "#e88a9c99",
+   "group": "tier",
+   "fields": [
+    "rankedRegexMatched",
+    "rseMatched"
+   ]
+  },
+  {
+   "label": "Reliability · SCENE",
+   "match": "^web scene$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/reliability-scene-grey.svg",
+   "border": "#a49db473",
+   "group": "tier",
+   "fields": [
+    "rankedRegexMatched",
+    "rseMatched"
+   ]
+  },
+  {
+   "label": "Reliability · 12GAUGESHOTGUN",
+   "match": "^12GaugeShotgun$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-12gaugeshotgun.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · 3CTWEB",
+   "match": "^3cTWeB$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-3ctweb.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · 3L",
+   "match": "^3L$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-3l.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · 4KBEC",
+   "match": "^4KBEC$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-4kbec.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · 9VOLT",
+   "match": "^9volt$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-9volt.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · ABBIE",
+   "match": "^ABBIE$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-abbie.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · AC",
+   "match": "^AC$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-ac.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · ADWEB",
+   "match": "^ADWeb$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-adweb.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · AERGIA",
+   "match": "^Aergia$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-aergia.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · AFRO",
+   "match": "^Afro$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-afro.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · AJP69",
+   "match": "^AJP69$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-ajp69.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · ALMIGHTY",
+   "match": "^Almighty$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-almighty.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · ANDY",
+   "match": "^ANDY$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-andy.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · ANE",
+   "match": "^ANE$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-ane.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · ANIMORPHS",
+   "match": "^Animorphs$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-animorphs.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · AOMUNDSON",
+   "match": "^AOmundson$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-aomundson.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · APEX",
+   "match": "^APEX$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-apex.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · ARCHIE",
+   "match": "^Archie$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-archie.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · ARG0",
+   "match": "^Arg0$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-arg0.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · ARID",
+   "match": "^Arid$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-arid.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · ASAKURA",
+   "match": "^Asakura$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-asakura.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · ASC",
+   "match": "^ASC$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-asc.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · ASENSHI",
+   "match": "^Asenshi$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-asenshi.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · ATELIER",
+   "match": "^ATELiER$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-atelier.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · B00BA",
+   "match": "^B00BA$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-b00ba.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · BAWS",
+   "match": "^Baws$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-baws.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · BBQ",
+   "match": "^BBQ$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-bbq.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · BEATRICE",
+   "match": "^Beatrice$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-beatrice.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · BHDSTUDIO",
+   "match": "^BHDStudio$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-bhdstudio.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · BIZKIT",
+   "match": "^BiZKiT$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-bizkit.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · BLACKROSE",
+   "match": "^BlackRose$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-blackrose.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · BLOOM",
+   "match": "^BLOOM$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-bloom.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · BLUELOBSTER",
+   "match": "^BlueLobster$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-bluelobster.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · BLURANIUM",
+   "match": "^BLURANiUM$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-bluranium.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · BLUTONIUM",
+   "match": "^BLUTONiUM$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-blutonium.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · BMF",
+   "match": "^BMF$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-bmf.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · BOLSHEVIK",
+   "match": "^Bolshevik$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-bolshevik.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · BTW",
+   "match": "^BTW$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-btw.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · BYNDR",
+   "match": "^BYNDR$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-byndr.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · C0KE",
+   "match": "^c0kE$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-c0ke.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · CAIT-SIDHE",
+   "match": "^Cait\\-Sidhe$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-cait-sidhe.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · CASSTUDIO",
+   "match": "^CasStudio$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-casstudio.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · CEBEX",
+   "match": "^CEBEX$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-cebex.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · CHDWEB",
+   "match": "^CHDWEB$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-chdweb.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · CHIHIRO",
+   "match": "^Chihiro$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-chihiro.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · CHIMERA",
+   "match": "^Chimera$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-chimera.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · CHOTAB",
+   "match": "^Chotab$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-chotab.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · CINEFEEL",
+   "match": "^Cinefeel$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-cinefeel.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · CINEPHILES",
+   "match": "^CiNEPHiLES$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-cinephiles.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · CIT",
+   "match": "^CiT$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-cit.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · CMRG",
+   "match": "^CMRG$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-cmrg.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · COMMIE",
+   "match": "^Commie$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-commie.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · COO7",
+   "match": "^Coo7$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-coo7.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · CRFW",
+   "match": "^CRFW$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-crfw.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · CRISC",
+   "match": "^CRiSC$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-crisc.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · CROW",
+   "match": "^Crow$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-crow.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · CRUD",
+   "match": "^CRUD$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-crud.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · CSS",
+   "match": "^CsS$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-css.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · CTR",
+   "match": "^CTR$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-ctr.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · CTRLHD",
+   "match": "^CtrlHD$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-ctrlhd.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · CYAN",
+   "match": "^Cyan$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-cyan.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · D-Z0N3",
+   "match": "^D\\-Z0N3$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-d-z0n3.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · D4C",
+   "match": "^D4C$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-d4c.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · DAE",
+   "match": "^Dae$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-dae.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · DAMEDESUYO",
+   "match": "^DameDesuYo$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-damedesuyo.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · DARIUSH",
+   "match": "^Dariush$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-dariush.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · DB",
+   "match": "^dB$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-db.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · DEANZEL",
+   "match": "^deanzel$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-deanzel.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · DECIBEL",
+   "match": "^decibeL$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-decibel.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · DEEP",
+   "match": "^DEEP$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-deep.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · DEKINAI",
+   "match": "^Dekinai$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-dekinai.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · DEMIHUMAN",
+   "match": "^DemiHuman$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-demihuman.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · DERP",
+   "match": "^derp$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-derp.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · DIY",
+   "match": "^DIY$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-diy.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · DOKI",
+   "match": "^Doki$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-doki.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · DON",
+   "match": "^DON$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-don.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · DOOKY",
+   "match": "^Dooky$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-dooky.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · DRACULA",
+   "match": "^DRACULA$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-dracula.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · DRAG",
+   "match": "^Drag$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-drag.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · EA",
+   "match": "^EA$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-ea.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · EBP",
+   "match": "^EbP$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-ebp.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · ECLIPSE",
+   "match": "^ECLiPSE$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-eclipse.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · EDGE",
+   "match": "^EDGE$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-edge.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · EDPH",
+   "match": "^EDPH$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-edph.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · ELDON",
+   "match": "^eldon$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-eldon.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · EMBER",
+   "match": "^EMBER$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-ember.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · END",
+   "match": "^END$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-end.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · EPSILON",
+   "match": "^EPSiLON$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-epsilon.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · ERAI-RAWS",
+   "match": "^Erai\\-raws$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-erai-raws.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · ETHICS",
+   "match": "^ETHiCS$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-ethics.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · EXP",
+   "match": "^EXP$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-exp.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · FATESUCKS",
+   "match": "^FateSucks$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-fatesucks.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · FC",
+   "match": "^FC$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-fc.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · FIEND",
+   "match": "^FIEND$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-fiend.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · FLE",
+   "match": "^FLE$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-fle.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · FLIGHTS",
+   "match": "^Flights$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-flights.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · FLUGEL",
+   "match": "^Flugel$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-flugel.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · FLUX",
+   "match": "^FLUX$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-flux.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · FOXTROT",
+   "match": "^Foxtrot$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-foxtrot.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · FRAMESTOR",
+   "match": "^FraMeSToR$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-framestor.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · FREEHOLD",
+   "match": "^Freehold$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-freehold.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · GAO",
+   "match": "^Gao$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-gao.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · GEEK",
+   "match": "^Geek$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-geek.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · GHOST",
+   "match": "^GHOST$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-ghost.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · GHS",
+   "match": "^GHS$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-ghs.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · GJM",
+   "match": "^GJM$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-gjm.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · GNOME",
+   "match": "^GNOME$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-gnome.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · GNOMISSION",
+   "match": "^GNOMiSSiON$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-gnomission.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · GST",
+   "match": "^GST$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-gst.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · HALLOWED",
+   "match": "^hallowed$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-hallowed.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · HARK0N",
+   "match": "^Hark0N$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-hark0n.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · HBO",
+   "match": "^HBO$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-hbo.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · HCHCSEN",
+   "match": "^hchcsen$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-hchcsen.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · HDCTV",
+   "match": "^HDCTV$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-hdctv.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · HEAVENLYOPPA",
+   "match": "^HeavenlyOppa$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-heavenlyoppa.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · HHWEB",
+   "match": "^HHWEB$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-hhweb.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · HIDT",
+   "match": "^HiDt$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-hidt.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · HIFI",
+   "match": "^HiFi$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-hifi.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · HISD",
+   "match": "^HiSD$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-hisd.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · HOLOMUX",
+   "match": "^Holomux$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-holomux.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · HONE",
+   "match": "^HONE$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-hone.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · HORRIBLERIPS",
+   "match": "^HorribleRips$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-horriblerips.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · HORRIBLESUBS",
+   "match": "^HorribleSubs$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-horriblesubs.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · HQMUX",
+   "match": "^HQMUX$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-hqmux.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · HYDES",
+   "match": "^hydes$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-hydes.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · IFT",
+   "match": "^iFT$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-ift.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · IJP",
+   "match": "^iJP$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-ijp.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · IKA",
+   "match": "^iKA$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-ika.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · IT00NZ",
+   "match": "^iT00NZ$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-it00nz.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · ITSOK",
+   "match": "^iTsOK$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-itsok.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · JETIX",
+   "match": "^JETIX$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-jetix.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · JKCT",
+   "match": "^JKCT$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-jkct.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · JOHNTITOR",
+   "match": "^JOHNTiTOR$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-johntitor.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · JUDAS",
+   "match": "^Judas$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-judas.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · JUDGMENT",
+   "match": "^Judgment$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-judgment.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · JYSZE",
+   "match": "^JySzE$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-jysze.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · KALEIDO",
+   "match": "^Kaleido$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-kaleido.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · KAN3D2M",
+   "match": "^KAN3D2M$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-kan3d2m.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · KANTAI",
+   "match": "^Kantai$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-kantai.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · KAWASUBS",
+   "match": "^KawaSubs$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-kawasubs.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · KAWATARE",
+   "match": "^Kawatare$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-kawatare.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · KHN",
+   "match": "^KHN$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-khn.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · KIMCHI",
+   "match": "^KiMCHI$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-kimchi.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · KINGS",
+   "match": "^KiNGS$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-kings.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · KITSUNE",
+   "match": "^Kitsune$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-kitsune.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · KIYOSHISTAR",
+   "match": "^KiyoshiStar$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-kiyoshistar.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · KOALA",
+   "match": "^koala$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-koala.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · KRALIMARKO",
+   "match": "^KRaLiMaRKo$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-kralimarko.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · KS",
+   "match": "^KS$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-ks.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · KULOT",
+   "match": "^Kulot$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-kulot.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · LAZY",
+   "match": "^LAZY$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-lazy.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · LIA",
+   "match": "^Lia$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-lia.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · LOLHD",
+   "match": "^LolHD$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-lolhd.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · LORD",
+   "match": "^LoRD$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-lord.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · LOSTYEARS",
+   "match": "^LostYears$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-lostyears.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · LOVEBUG",
+   "match": "^LoveBug$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-lovebug.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · LULU",
+   "match": "^Lulu$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-lulu.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · LYS1TH3A",
+   "match": "^LYS1TH3A$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-lys1th3a.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · MADSKY",
+   "match": "^MADSKY$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-madsky.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · MAINFRAME",
+   "match": "^MainFrame$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-mainframe.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · MARK",
+   "match": "^MARK$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-mark.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · MC",
+   "match": "^MC$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-mc.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · MCBALLS",
+   "match": "^McBalls$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-mcballs.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · MEAKES",
+   "match": "^Meakes$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-meakes.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · METAL",
+   "match": "^Metal$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-metal.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · MIU",
+   "match": "^MiU$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-miu.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · MMR",
+   "match": "^MMR$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-mmr.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · MONKEE",
+   "match": "^monkee$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-monkee.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · MOTTOJ",
+   "match": "^mottoj$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-mottoj.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · MOXIE",
+   "match": "^Moxie$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-moxie.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · MRHULK",
+   "match": "^MrHulk$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-mrhulk.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · MZABI",
+   "match": "^MZABI$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-mzabi.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · NAIYAS",
+   "match": "^naiyas$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-naiyas.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · NANDESUKA",
+   "match": "^NanDesuKa$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-nandesuka.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · NCMT",
+   "match": "^NCmt$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-ncmt.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · NH",
+   "match": "^NH$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-nh.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · NINJACENTRAL",
+   "match": "^NINJACENTRAL$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-ninjacentral.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · NOSIVID",
+   "match": "^NOSiViD$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-nosivid.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · NPMS",
+   "match": "^NPMS$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-npms.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · NTB",
+   "match": "^NTb$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-ntb.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · NTG",
+   "match": "^NTG$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-ntg.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · NTRM",
+   "match": "^NTRM$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-ntrm.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · NYH",
+   "match": "^NYH$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-nyh.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · O7",
+   "match": "^o7$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-o7.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · ORBITRON",
+   "match": "^orbitron$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-orbitron.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · OURTV",
+   "match": "^OurTV$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-ourtv.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · PANDAMOON",
+   "match": "^PandaMoon$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-pandamoon.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · PAXA",
+   "match": "^PAXA$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-paxa.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · PEXA",
+   "match": "^PEXA$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-pexa.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · PHANTEAM",
+   "match": "^Phanteam$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-phanteam.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · PHOENIX",
+   "match": "^PHOENiX$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-phoenix.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · PIRAMIDHEAD",
+   "match": "^PiRAMiDHEAD$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-piramidhead.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · PIZZA",
+   "match": "^Pizza$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-pizza.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · PLAYBD",
+   "match": "^playBD$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-playbd.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · PLAYHD",
+   "match": "^playHD$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-playhd.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · PLAYWEB",
+   "match": "^PlayWeb$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-playweb.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · PMP",
+   "match": "^PmP$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-pmp.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · PROF",
+   "match": "^Prof$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-prof.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · PSIG",
+   "match": "^PSiG$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-psig.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · PTER",
+   "match": "^PTer$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-pter.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · PTP",
+   "match": "^PTP$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-ptp.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · QM",
+   "match": "^QM$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-qm.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · QOQ",
+   "match": "^QOQ$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-qoq.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · RANDOMBYTES",
+   "match": "^RandomBytes$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-randombytes.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · RAWR",
+   "match": "^RAWR$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-rawr.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · ROCCAT",
+   "match": "^ROCCaT$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-roccat.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · RTFM",
+   "match": "^RTFM$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-rtfm.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · RTN",
+   "match": "^RTN$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-rtn.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · SA89",
+   "match": "^SA89$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-sa89.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · SBR",
+   "match": "^SbR$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-sbr.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · SCY",
+   "match": "^SCY$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-scy.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · SDCC",
+   "match": "^SDCC$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-sdcc.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · SENJOU",
+   "match": "^Senjou$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-senjou.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · SETSUGEN",
+   "match": "^Setsugen$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-setsugen.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · SH3LBY",
+   "match": "^SH3LBY$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-sh3lby.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · SHINE",
+   "match": "^SHiNE$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-shine.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · SIC",
+   "match": "^SiC$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-sic.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · SICFOI",
+   "match": "^SiCFoI$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-sicfoi.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · SIGMA",
+   "match": "^SIGMA$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-sigma.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · SLIGNOME",
+   "match": "^SLiGNOME$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-slignome.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · SMOKE",
+   "match": "^Smoke$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-smoke.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · SMOL",
+   "match": "^smol$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-smol.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · SMURF",
+   "match": "^SMURF$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-smurf.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · SOBSPLEASE",
+   "match": "^SobsPlease$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-sobsplease.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · SOLAR",
+   "match": "^SoLaR$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-solar.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · SOM",
+   "match": "^SoM$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-som.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · SOME-STUFFS",
+   "match": "^Some\\-Stuffs$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-some-stuffs.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · SPHD",
+   "match": "^SPHD$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-sphd.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · SPIRIT",
+   "match": "^SPiRiT$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-spirit.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · SUBSPLEASE",
+   "match": "^SubsPlease$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-subsplease.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · SUMVISION",
+   "match": "^SumVision$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-sumvision.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · SURFINBIRD",
+   "match": "^SURFINBIRD$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-surfinbird.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · SWAGLANDER",
+   "match": "^SwAgLaNdEr$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-swaglander.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · SYNFM",
+   "match": "^SYNFM$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-synfm.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · T4H",
+   "match": "^T4H$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-t4h.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · T6D",
+   "match": "^T6D$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-t6d.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · TAYTO",
+   "match": "^TayTO$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-tayto.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · TDD",
+   "match": "^TDD$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-tdd.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · TENSHI",
+   "match": "^tenshi$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-tenshi.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · TEPES",
+   "match": "^TEPES$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-tepes.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · THEFARM",
+   "match": "^TheFarm$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-thefarm.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · THIGHS",
+   "match": "^Thighs$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-thighs.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · TNP",
+   "match": "^TnP$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-tnp.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · TOA",
+   "match": "^TOA$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-toa.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · TOMMY",
+   "match": "^TOMMY$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-tommy.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · TOONSHUB",
+   "match": "^ToonsHub$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-toonshub.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · TRITON",
+   "match": "^TRiToN$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-triton.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · TSUNDERE",
+   "match": "^Tsundere$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-tsundere.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · TTGA",
+   "match": "^TTGA$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-ttga.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · TVSMASH",
+   "match": "^TVSmash$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-tvsmash.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · ULTRAREMUX",
+   "match": "^UltraRemux$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-ultraremux.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · URANIME",
+   "match": "^URANIME$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-uranime.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · VANILLA",
+   "match": "^Vanilla$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-vanilla.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · VARYG",
+   "match": "^VARYG$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-varyg.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · VIETHD",
+   "match": "^VietHD$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-viethd.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · VISION",
+   "match": "^ViSiON$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-vision.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · VISUM",
+   "match": "^ViSUM$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-visum.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · VIVID",
+   "match": "^Vivid$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-vivid.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · VODES",
+   "match": "^Vodes$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-vodes.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · VULCAN",
+   "match": "^VULCAN$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-vulcan.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · W4NK3R",
+   "match": "^W4NK3R$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-w4nk3r.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · WAP",
+   "match": "^WAP$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-wap.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · WBDP",
+   "match": "^WBDP$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-wbdp.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · WEBDV",
+   "match": "^WEBDV$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-webdv.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · WELP",
+   "match": "^WELP$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-welp.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · WENDY",
+   "match": "^Wendy$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-wendy.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · WILDCAT",
+   "match": "^WiLDCAT$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-wildcat.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · WSE",
+   "match": "^WSE$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-wse.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · XEBEC",
+   "match": "^XEBEC$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-xebec.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · XEPA",
+   "match": "^XEPA$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-xepa.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · YUKI",
+   "match": "^Yuki$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-yuki.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · YURASUKA",
+   "match": "^YURASUKA$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-yurasuka.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · YURI",
+   "match": "^YURI$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-yuri.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · Z4ST1N",
+   "match": "^Z4ST1N$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-z4st1n.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · ZEROBUILD",
+   "match": "^ZeroBuild$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-zerobuild.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · ZIGZAB",
+   "match": "^ZigZab$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-zigzab.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · ZIGZAG",
+   "match": "^ZigZag$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-zigzag.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · ZOROSENPAI",
+   "match": "^ZoroSenpai$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-zorosenpai.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · ZQ",
+   "match": "^ZQ$",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/group-zq.svg",
+   "border": "#a49db473",
+   "group": "releasegroup",
+   "fields": [
+    "releaseGroup"
+   ]
+  },
+  {
+   "label": "Reliability · PROPER",
+   "match": "\\bproper\\b",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/reliability-proper-grey.svg",
+   "border": "#a49db473",
+   "group": "repack",
+   "fields": [
+    "filename",
+    "folderName"
+   ]
+  },
+  {
+   "label": "Reliability · REPACK",
+   "match": "\\b(repack|rerip)\\d?\\b",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/reliability-repack-grey.svg",
+   "border": "#a49db473",
+   "group": "repack",
+   "fields": [
+    "filename",
+    "folderName"
+   ]
+  },
+  {
+   "label": "Reliability · Netflix",
+   "match": "^🔎 Netflix(?: ⁘|$)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/svc-netflix.svg",
+   "border": "#a49db473",
+   "group": "service",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Reliability · Prime Video",
+   "match": "^🔎 Prime\\ Video(?: ⁘|$)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/svc-primevideo.svg",
+   "border": "#a49db473",
+   "group": "service",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Reliability · Apple TV",
+   "match": "^🔎 Apple\\ TV(?: ⁘|$)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/svc-appletv.svg",
+   "border": "#a49db473",
+   "group": "service",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Reliability · Disney+",
+   "match": "^🔎 Disney\\+(?: ⁘|$)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/svc-disneyplus.svg",
+   "border": "#a49db473",
+   "group": "service",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Reliability · HBO Max",
+   "match": "^🔎 HBO\\ Max(?: ⁘|$)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/svc-hbomax.svg",
+   "border": "#a49db473",
+   "group": "service",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Reliability · Hulu",
+   "match": "^🔎 Hulu(?: ⁘|$)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/svc-hulu.svg",
+   "border": "#a49db473",
+   "group": "service",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Reliability · Paramount+",
+   "match": "^🔎 Paramount\\+(?: ⁘|$)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/svc-paramountplus.svg",
+   "border": "#a49db473",
+   "group": "service",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Reliability · Peacock",
+   "match": "^🔎 Peacock(?: ⁘|$)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/svc-peacock.svg",
+   "border": "#a49db473",
+   "group": "service",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Reliability · Crunchyroll",
+   "match": "^🔎 Crunchyroll(?: ⁘|$)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/svc-crunchyroll.svg",
+   "border": "#a49db473",
+   "group": "service",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Reliability · iTunes",
+   "match": "^🔎 iTunes(?: ⁘|$)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/svc-itunes.svg",
+   "border": "#a49db473",
+   "group": "service",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Reliability · Google TV",
+   "match": "^🔎 Google\\ TV(?: ⁘|$)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/svc-googletv.svg",
+   "border": "#a49db473",
+   "group": "service",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Reliability · Showtime",
+   "match": "^🔎 Showtime(?: ⁘|$)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/svc-showtime.svg",
+   "border": "#a49db473",
+   "group": "service",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Reliability · SkyShowtime",
+   "match": "^🔎 SkyShowtime(?: ⁘|$)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/svc-skyshowtime.svg",
+   "border": "#a49db473",
+   "group": "service",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Reliability · Stan",
+   "match": "^🔎 Stan(?: ⁘|$)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/svc-stan.svg",
+   "border": "#a49db473",
+   "group": "service",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Reliability · Crave",
+   "match": "^🔎 Crave(?: ⁘|$)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/svc-crave.svg",
+   "border": "#a49db473",
+   "group": "service",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Reliability · MGM+",
+   "match": "^🔎 MGM\\+(?: ⁘|$)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/svc-mgmplus.svg",
+   "border": "#a49db473",
+   "group": "service",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Reliability · Criterion Channel",
+   "match": "^🔎 Criterion\\ Channel(?: ⁘|$)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/svc-criterion.svg",
+   "border": "#a49db473",
+   "group": "service",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Reliability · AMC",
+   "match": "^🔎 AMC(?: ⁘|$)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/svc-amc.svg",
+   "border": "#a49db473",
+   "group": "service",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Reliability · Adult Swim",
+   "match": "^🔎 Adult\\ Swim(?: ⁘|$)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/svc-adultswim.svg",
+   "border": "#a49db473",
+   "group": "service",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Reliability · Cartoon Network",
+   "match": "^🔎 Cartoon\\ Network(?: ⁘|$)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/svc-cartoonnetwork.svg",
+   "border": "#a49db473",
+   "group": "service",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Reliability · Nickelodeon",
+   "match": "^🔎 Nickelodeon(?: ⁘|$)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/svc-nickelodeon.svg",
+   "border": "#a49db473",
+   "group": "service",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Reliability · PBS",
+   "match": "^🔎 PBS(?: ⁘|$)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/svc-pbs.svg",
+   "border": "#a49db473",
+   "group": "service",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Reliability · NBC",
+   "match": "^🔎 NBC(?: ⁘|$)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/svc-nbc.svg",
+   "border": "#a49db473",
+   "group": "service",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Reliability · CBS",
+   "match": "^🔎 CBS(?: ⁘|$)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/svc-cbs.svg",
+   "border": "#a49db473",
+   "group": "service",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Reliability · SYFY",
+   "match": "^🔎 SYFY(?: ⁘|$)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/svc-syfy.svg",
+   "border": "#a49db473",
+   "group": "service",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Reliability · Animal Planet",
+   "match": "^🔎 Animal\\ Planet(?: ⁘|$)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/svc-animalplanet.svg",
+   "border": "#a49db473",
+   "group": "service",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Reliability · DC Universe",
+   "match": "^🔎 DC\\ Universe(?: ⁘|$)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/svc-dcuniverse.svg",
+   "border": "#a49db473",
+   "group": "service",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Reliability · Hallmark",
+   "match": "^🔎 Hallmark(?: ⁘|$)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/svc-hallmark.svg",
+   "border": "#a49db473",
+   "group": "service",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Reliability · Sony",
+   "match": "^🔎 Sony(?: ⁘|$)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/svc-sony.svg",
+   "border": "#a49db473",
+   "group": "service",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Reliability · Sony Pictures Core",
+   "match": "^🔎 Sony\\ Pictures\\ Core(?: ⁘|$)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/svc-sonypicturescore.svg",
+   "border": "#a49db473",
+   "group": "service",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Reliability · The Roku Channel",
+   "match": "^🔎 The\\ Roku\\ Channel(?: ⁘|$)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/svc-roku.svg",
+   "border": "#a49db473",
+   "group": "service",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Reliability · Movies Anywhere",
+   "match": "^🔎 Movies\\ Anywhere(?: ⁘|$)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/svc-moviesanywhere.svg",
+   "border": "#a49db473",
+   "group": "service",
+   "fields": [
+    "description"
+   ]
+  },
+  {
+   "label": "Reliability · VICE",
+   "match": "^🔎 VICE(?: ⁘|$)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/svc-vice.svg",
+   "border": "#a49db473",
+   "group": "service",
+   "fields": [
+    "description"
+   ]
+  }
+ ]
+}
