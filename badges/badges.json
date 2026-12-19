@@ -307,15 +307,6 @@
    ]
   },
   {
-   "label": "Title · NO SUBS",
-   "match": "(?=[\\s\\S]*⁘nosubs\\b)",
-   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/title-no-subs-q5.svg",
-   "border": "#c0283f",
-   "fields": [
-    "description"
-   ]
-  },
-  {
    "label": "Title · LIBRARY",
    "match": "(?=[\\s\\S]*⁘lib\\b)",
    "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/title-library.svg",
@@ -437,7 +428,7 @@
   {
    "label": "HDR · DOLBY VISION · HDR10+",
    "match": "(?=[\\s\\S]*\\bdv\\b)(?=[\\s\\S]*hdr10\\+)",
-   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/hdr-dolby-vision-hdr10-q1.svg",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/hdr-dolby-vision-hdr10plus-q1.svg",
    "border": "#b8955a",
    "group": "hdr",
    "fields": [
