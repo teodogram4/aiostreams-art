@@ -51,6 +51,16 @@
    ]
   },
   {
+   "label": "Title · up to 1080",
+   "match": "(?=[\\s\\S]*⁘upto1080\\b)",
+   "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/title-1080-q2.svg",
+   "border": "#ece2cc80",
+   "group": "resolution",
+   "fields": [
+    "description"
+   ]
+  },
+  {
    "label": "Title · ?",
    "match": "(?=[\\s\\S]*⁘nores\\b)",
    "image": "https://raw.githubusercontent.com/teodogram4/aiostreams-art/main/badges/pack/title-unknown-res.svg",

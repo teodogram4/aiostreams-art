@@ -38,9 +38,10 @@
   },
   {
    "name": "🚀 FHD",
-   "query": "1080p",
+   "query": "/^1080p$|⁘upto1080\\b/",
    "fields": [
-    "resolution"
+    "resolution",
+    "description"
    ]
   },
   {
